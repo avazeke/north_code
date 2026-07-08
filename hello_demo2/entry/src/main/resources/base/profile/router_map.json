@@ -1,0 +1,15 @@
+{
+  "routerMap": [
+    {
+    "name": "PetStatus",
+    "pageSourceFile": "src/main/ets/pages/PetStatus.ets",
+    "buildFunction": "PageOneBuilder"
+    },
+    {
+      "name": "AlarmPage",
+      "pageSourceFile": "src/main/ets/pages/AlarmPage.ets",
+      "buildFunction": "PageOneBuilder"
+    }
+
+  ]
+}

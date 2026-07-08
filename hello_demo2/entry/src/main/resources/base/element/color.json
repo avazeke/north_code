@@ -1,0 +1,28 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "playing_text_blue",
+      "value": "#0099ff"
+    },
+    {
+      "name": "not_playing_text_gray",
+      "value": "#888888"
+    },
+    {
+      "name": "bg_white",
+      "value": "#F5F7FA"
+    },
+    {
+      "name": "page_title_color",
+      "value": "#FF151313"
+    },
+    {
+      "name": "update_clear_color",
+      "value": "#FF484646"
+    }
+  ]
+}

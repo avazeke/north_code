@@ -1,0 +1,42 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "playing_status",
+      "value": "逗宠中"
+    },
+    {
+      "name": "not_playing_status",
+      "value": "未逗宠"
+    },
+    {
+      "name": "textPetStatus",
+      "value": "PetStatus"
+    },
+    {
+      "name": "textIndex",
+      "value": "Index"
+    },
+    {
+      "name": "textAlarmPage",
+      "value": "AlarmPage"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "用于连接 MQTT 服务器进行设备通信"
+    }
+
+
+  ]
+}
